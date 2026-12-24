@@ -4,6 +4,7 @@ import {
   mnemonicToStr,
   heuristicMnemonic
 } from 'worcoder-js';
+import { startUpdates } from './update';
 
 // Wait for the DOM to load
 document.addEventListener('DOMContentLoaded', () => {
@@ -11,6 +12,8 @@ document.addEventListener('DOMContentLoaded', () => {
   const decodeButton = document.getElementById('decodeButton');
   const dataInput = document.getElementById('dataInput');
   const mnemonicInput = document.getElementById('mnemonicInput');
+
+  startUpdates();
 
   // Encode Function
   encodeButton.addEventListener('click', () => {

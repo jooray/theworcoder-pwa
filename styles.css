@@ -54,3 +54,13 @@ body {
 .button:hover {
   background-color: #0c0;
 }
+
+.notice {
+  border: 1px solid #0f0;
+  padding: 10px;
+}
+
+.version {
+  font-size: 0.8em;
+  text-align: center;
+}

@@ -35,3 +35,9 @@ npm run build
 ```
 
 The resulting files in dist/ can be copied to a webserver.
+
+## Releasing
+
+Raise the version first (`npm version 1.2.0 --no-git-tag-version`). Open pages compare it with
+`version.json` and load the new release by themselves, once both text fields are empty. Copy
+`index.html` after the scripts and styles, then `service-worker.js`, and `version.json` last.

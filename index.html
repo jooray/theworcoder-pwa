@@ -7,7 +7,7 @@
   <title>The Worcoder PWA</title>
   <link rel="manifest" href="manifest.json">
   <link rel="icon" href="icons/icon-192.png">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=__VERSION__">
 </head>
 <body>
   <div class="container">
@@ -23,22 +23,11 @@
 
     <label for="mnemonicInput" class="label">Mnemonic</label>
     <textarea id="mnemonicInput" class="textInput" placeholder="Enter mnemonic words..."></textarea>
+
+    <p id="updateNotice" class="notice" role="status" hidden></p>
+    <p id="version" class="version"></p>
   </div>
 
-  <script src="main.min.js"></script>
-  <script>
-    // Register the service worker
-    if ('serviceWorker' in navigator) {
-      window.addEventListener('load', () => {
-        navigator.serviceWorker.register('service-worker.js')
-          .then(registration => {
-            console.log('ServiceWorker registration successful with scope:', registration.scope);
-          })
-          .catch(error => {
-            console.error('ServiceWorker registration failed:', error);
-          });
-      });
-    }
-  </script>
+  <script src="main.min.js?v=__VERSION__"></script>
 </body>
 </html>
