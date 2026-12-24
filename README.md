@@ -9,7 +9,6 @@ A Progressive Web app for converting an arbitrary string into a sequence of mnem
 
 - [worcoder](https://github.com/jooray/worcoder): Python library to encode strings as mnemonic words
 - [worcoder-js](https://github.com/jooray/worcoder-js): JavaScript library to encode strings as mnemonic words
-- [theworcoder-desktop](https://github.com/jooray/theworcoder-desktop): desktop app to turn a string into a mnemonic phrase and back
 
 **Full project showcase:** [all my projects](https://juraj.bednar.io/showcase/).
 
@@ -24,7 +23,7 @@ JavaScript version: [worcoder-js](https://github.com/jooray/worcoder-js)
 
 Python library: [worcoder](https://github.com/jooray/worcoder)
 
-Desktop app: [theworcoder-desktop](https://github.com/jooray/theworcoder-desktop)
+Desktop app: [theworcoder-desktop](https://github.com/jooray/theworcoder-desktop) (archived)
 
 ## Building
 
